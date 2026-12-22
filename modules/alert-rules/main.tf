@@ -73,6 +73,6 @@ output "rules_yaml" {
 }
 
 output "paging_alerts" {
-  description = "Alerts that wake someone up."
+  description = "Alerts that wake someone up, also a test update"
   value       = [for rule in var.rules : rule.alert if rule.severity == "page"]
 }
